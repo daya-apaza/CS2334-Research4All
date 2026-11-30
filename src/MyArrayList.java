@@ -1,90 +1,70 @@
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
-public class MyArrayList<T> implements Iterable<T> {
+//type parameter
+public class MyArrayList<E> {
 
-    private Object[] elements = new Object[2];
-    private int size = 0;
-
+	//type parameter as type
+    private E[] elements;
+    private int size;
+    
+    //Constructor
+    MyArrayList(){
+    	//cast to a generic type
+    	elements = (E[]) new Object[1];
+    	size = 0;
+    }
+    //return the number of elements in the list
     public int size() {
         return size;
     }
-
-    // Add a value at the end of the list.
-    public void add(T value) {
-        add(size, value);
+    
+    //return element at position index
+    public E get(int index) {
+    	if (index < 0 || index >= size)
+    	throw new ArrayIndexOutOfBoundsException(index);
+    	
+    	else
+    		return elements[index];
     }
-
-    // Insert a value at a specific index.
-    public void add(int index, T value) {
-        if (index < 0 || index > size) {
-            throw new IndexOutOfBoundsException("Invalid index: " + index);
-        }
-
-        if (size == elements.length) {
-            grow();
-        }
-
-        // Shift values to the right to make room at index.
-        for (int i = size; i > index; i--) {
-            elements[i] = elements[i - 1];
-        }
-
-        elements[index] = value;
-        size++;
+    
+    //replece element at position index with newElement
+    public E set(int index, E newValue) {
+    	if (index < 0 || index >= size)
+    	throw new ArrayIndexOutOfBoundsException(index);
+    	E oldvalue = elements[index]; // save old
+    	elements[index] = newValue;
+    	return oldvalue;
     }
-
-    @SuppressWarnings("unchecked")
-    public T get(int index) {
-        if (index < 0 || index >= size) {
-            throw new IndexOutOfBoundsException("Invalid index: " + index);
-        }
-
-        return (T) elements[index];
+    
+    //add object to the end of the list, return true
+    public boolean add(E obj) {
+    	growIfFull();
+    	elements[size] = obj;
+    	size++;
+    	return true;
     }
-
-    // Remove and return the value at the given index.
-    public T remove(int index) {
-        T removedValue = get(index);
-
-        // Shift the remaining values to the left to fill the gap.
-        for (int i = index; i < size - 1; i++) {
-            elements[i] = elements[i + 1];
-        }
-
-        size--;
-        elements[size] = null;
-        return removedValue;
+    
+    //Helper method to double the length of values
+    private void growIfFull(){
+    	if (size==elements.length) {
+    		E[] bigger = (E[]) new Object[size * 2];
+    		for (int i = 0; i < elements.length; i++) {
+    		bigger[i] = elements[i];
+    		}
+    		elements = bigger;
+    	}
     }
-
-    private void grow() {
-        Object[] larger = new Object[elements.length * 2];
-
-        for (int i = 0; i < size; i++) {
-            larger[i] = elements[i];
-        }
-
-        elements = larger;
+    
+    //Insert obj at position index
+    public void add(int index, E obj) {
+    if (index < 0 || index > size)
+    	throw new ArrayIndexOutOfBoundsException(index);
+    growIfFull();
+    for (int from = size-1; from >= index; from--) {
+    elements[from+1] = elements[from];
     }
-
-    @Override
-    public Iterator<T> iterator() {
-        return new Iterator<T>() {
-            private int nextIndex = 0;
-
-            @Override
-            public boolean hasNext() {
-                return nextIndex < size;
-            }
-
-            @Override
-            public T next() {
-                if (!hasNext()) {
-                    throw new NoSuchElementException();
-                }
-
-                return get(nextIndex++);
-            }
-        };
+    elements[index] = obj;
+    size++;
     }
 }

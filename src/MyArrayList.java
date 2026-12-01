@@ -9,7 +9,8 @@ public class MyArrayList<E> {
     private int size;
     
     //Constructor
-    MyArrayList(){
+    @SuppressWarnings("unchecked")
+	MyArrayList(){
     	//cast to a generic type
     	elements = (E[]) new Object[1];
     	size = 0;
@@ -46,7 +47,8 @@ public class MyArrayList<E> {
     }
     
     //Helper method to double the length of values
-    private void growIfFull(){
+    @SuppressWarnings("unchecked")
+	private void growIfFull(){
     	if (size==elements.length) {
     		E[] bigger = (E[]) new Object[size * 2];
     		for (int i = 0; i < elements.length; i++) {

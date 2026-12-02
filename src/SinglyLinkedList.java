@@ -1,7 +1,8 @@
+import java.util.Iterator;
 import java.util.NoSuchElementException;
 import java.util.Objects;
 
-public class SinglyLinkedList<E> {
+public class SinglyLinkedList<E> implements Iterable<E> {
 
     private Node first;
     private int size;
@@ -147,5 +148,28 @@ public class SinglyLinkedList<E> {
         }
 
         return result.append("null").toString();
+    }
+    
+    @Override
+    public Iterator<E> iterator() {
+        return new Iterator<E>() {
+            private Node current = first;
+
+            @Override
+            public boolean hasNext() {
+                return current != null;
+            }
+
+            @Override
+            public E next() {
+                if (!hasNext()) {
+                    throw new NoSuchElementException();
+                }
+
+                E value = current.data;
+                current = current.next;
+                return value;
+            }
+        };
     }
 }

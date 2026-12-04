@@ -1,137 +1,321 @@
 Implementation, Data type, Size, Operation, Measured runs, Operations per run, Mean nanos per operation
-MyArrayList,Integer,10000,Traversal,10,10000,20.03124
-MyArrayList,Integer,10000,Random lookup,10,100,37.001
-MyArrayList,Integer,10000,Insert BEGINNING,10,100,10614.916
-MyArrayList,Integer,10000,Delete BEGINNING,10,100,9923.541
-MyArrayList,Integer,10000,Insert MIDDLE,10,100,4744.667
-MyArrayList,Integer,10000,Delete MIDDLE,10,100,4800.668
-MyArrayList,Integer,10000,Insert END,10,100,17.457
-MyArrayList,Integer,10000,Delete END,10,100,35.626
-SinglyLinkedList,Integer,10000,Traversal,10,10000,42.54457
-SinglyLinkedList,Integer,10000,Random lookup,10,100,10087.752
-SinglyLinkedList,Integer,10000,Insert BEGINNING,10,100,20.335
-SinglyLinkedList,Integer,10000,Delete BEGINNING,10,100,40.0
-SinglyLinkedList,Integer,10000,Insert MIDDLE,10,100,8936.46
-SinglyLinkedList,Integer,10000,Delete MIDDLE,10,100,8867.958
-SinglyLinkedList,Integer,10000,Insert END,10,100,17790.294
-SinglyLinkedList,Integer,10000,Delete END,10,100,17713.127
-java.util.ArrayList,Integer,10000,Traversal,10,10000,39.65958
-java.util.ArrayList,Integer,10000,Random lookup,10,100,27.583
-java.util.ArrayList,Integer,10000,Insert BEGINNING,10,100,860.709
-java.util.ArrayList,Integer,10000,Delete BEGINNING,10,100,834.331
-java.util.ArrayList,Integer,10000,Insert MIDDLE,10,100,389.166
-java.util.ArrayList,Integer,10000,Delete MIDDLE,10,100,397.002
-java.util.ArrayList,Integer,10000,Insert END,10,100,39.667
-java.util.ArrayList,Integer,10000,Delete END,10,100,45.207
-java.util.LinkedList,Integer,10000,Traversal,10,10000,32.89417
-java.util.LinkedList,Integer,10000,Random lookup,10,100,4551.126
-java.util.LinkedList,Integer,10000,Insert BEGINNING,10,100,140.249
-java.util.LinkedList,Integer,10000,Delete BEGINNING,10,100,88.458
-java.util.LinkedList,Integer,10000,Insert MIDDLE,10,100,8954.082
-java.util.LinkedList,Integer,10000,Delete MIDDLE,10,100,9083.294
-java.util.LinkedList,Integer,10000,Insert END,10,100,74.168
-java.util.LinkedList,Integer,10000,Delete END,10,100,48.457
-MyArrayList,String,10000,Traversal,10,10000,41.79082
-MyArrayList,String,10000,Random lookup,10,100,23.752
-MyArrayList,String,10000,Insert BEGINNING,10,100,10438.751
-MyArrayList,String,10000,Delete BEGINNING,10,100,9917.874
-MyArrayList,String,10000,Insert MIDDLE,10,100,5062.875
-MyArrayList,String,10000,Delete MIDDLE,10,100,5291.873
-MyArrayList,String,10000,Insert END,10,100,18.123
-MyArrayList,String,10000,Delete END,10,100,34.376
-SinglyLinkedList,String,10000,Traversal,10,10000,3.67082
-SinglyLinkedList,String,10000,Random lookup,10,100,10761.083
-SinglyLinkedList,String,10000,Insert BEGINNING,10,100,19.124
-SinglyLinkedList,String,10000,Delete BEGINNING,10,100,35.167
-SinglyLinkedList,String,10000,Insert MIDDLE,10,100,9235.415
-SinglyLinkedList,String,10000,Delete MIDDLE,10,100,8892.415
-SinglyLinkedList,String,10000,Insert END,10,100,17930.041
-SinglyLinkedList,String,10000,Delete END,10,100,18875.541
-java.util.ArrayList,String,10000,Traversal,10,10000,4.30126
-java.util.ArrayList,String,10000,Random lookup,10,100,27.21
-java.util.ArrayList,String,10000,Insert BEGINNING,10,100,838.833
-java.util.ArrayList,String,10000,Delete BEGINNING,10,100,773.002
-java.util.ArrayList,String,10000,Insert MIDDLE,10,100,391.084
-java.util.ArrayList,String,10000,Delete MIDDLE,10,100,395.5
-java.util.ArrayList,String,10000,Insert END,10,100,43.042
-java.util.ArrayList,String,10000,Delete END,10,100,39.252
-java.util.LinkedList,String,10000,Traversal,10,10000,5.97873
-java.util.LinkedList,String,10000,Random lookup,10,100,4670.211
-java.util.LinkedList,String,10000,Insert BEGINNING,10,100,28.209
-java.util.LinkedList,String,10000,Delete BEGINNING,10,100,41.792
-java.util.LinkedList,String,10000,Insert MIDDLE,10,100,9631.79
-java.util.LinkedList,String,10000,Delete MIDDLE,10,100,9373.667
-java.util.LinkedList,String,10000,Insert END,10,100,12.875
-java.util.LinkedList,String,10000,Delete END,10,100,8.209
-MyArrayList,Integer,50000,Traversal,10,50000,4.584916
-MyArrayList,Integer,50000,Random lookup,10,100,22.791
-MyArrayList,Integer,50000,Insert BEGINNING,10,100,56040.915
-MyArrayList,Integer,50000,Delete BEGINNING,10,100,63026.124
-MyArrayList,Integer,50000,Insert MIDDLE,10,100,25296.958
-MyArrayList,Integer,50000,Delete MIDDLE,10,100,24682.375
-MyArrayList,Integer,50000,Insert END,10,100,17.459
-MyArrayList,Integer,50000,Delete END,10,100,33.251
-SinglyLinkedList,Integer,50000,Traversal,10,50000,4.547084
-SinglyLinkedList,Integer,50000,Random lookup,10,100,42130.624
-SinglyLinkedList,Integer,50000,Insert BEGINNING,10,100,18.711
-SinglyLinkedList,Integer,50000,Delete BEGINNING,10,100,32.958
-SinglyLinkedList,Integer,50000,Insert MIDDLE,10,100,43259.208
-SinglyLinkedList,Integer,50000,Delete MIDDLE,10,100,43223.959
-SinglyLinkedList,Integer,50000,Insert END,10,100,86574.292
-SinglyLinkedList,Integer,50000,Delete END,10,100,86321.707
-java.util.ArrayList,Integer,50000,Traversal,10,50000,4.755752
-java.util.ArrayList,Integer,50000,Random lookup,10,100,5.833
-java.util.ArrayList,Integer,50000,Insert BEGINNING,10,100,4312.167
-java.util.ArrayList,Integer,50000,Delete BEGINNING,10,100,4360.54
-java.util.ArrayList,Integer,50000,Insert MIDDLE,10,100,1827.293
-java.util.ArrayList,Integer,50000,Delete MIDDLE,10,100,1828.375
-java.util.ArrayList,Integer,50000,Insert END,10,100,5.709
-java.util.ArrayList,Integer,50000,Delete END,10,100,8.751
-java.util.LinkedList,Integer,50000,Traversal,10,50000,5.665504
-java.util.LinkedList,Integer,50000,Random lookup,10,100,21386.708
-java.util.LinkedList,Integer,50000,Insert BEGINNING,10,100,15.754
-java.util.LinkedList,Integer,50000,Delete BEGINNING,10,100,9.545
-java.util.LinkedList,Integer,50000,Insert MIDDLE,10,100,43033.876
-java.util.LinkedList,Integer,50000,Delete MIDDLE,10,100,44615.583
-java.util.LinkedList,Integer,50000,Insert END,10,100,12.791
-java.util.LinkedList,Integer,50000,Delete END,10,100,9.623
-MyArrayList,String,50000,Traversal,10,50000,4.865416
-MyArrayList,String,50000,Random lookup,10,100,25.628
-MyArrayList,String,50000,Insert BEGINNING,10,100,51213.208
-MyArrayList,String,50000,Delete BEGINNING,10,100,51851.376
-MyArrayList,String,50000,Insert MIDDLE,10,100,25596.833
-MyArrayList,String,50000,Delete MIDDLE,10,100,25923.498
-MyArrayList,String,50000,Insert END,10,100,4.958
-MyArrayList,String,50000,Delete END,10,100,8.416
-SinglyLinkedList,String,50000,Traversal,10,50000,4.811004
-SinglyLinkedList,String,50000,Random lookup,10,100,42405.417
-SinglyLinkedList,String,50000,Insert BEGINNING,10,100,19.001
-SinglyLinkedList,String,50000,Delete BEGINNING,10,100,34.752
-SinglyLinkedList,String,50000,Insert MIDDLE,10,100,43774.875
-SinglyLinkedList,String,50000,Delete MIDDLE,10,100,43332.457
-SinglyLinkedList,String,50000,Insert END,10,100,98892.044
-SinglyLinkedList,String,50000,Delete END,10,100,86651.75
-java.util.ArrayList,String,50000,Traversal,10,50000,4.904416
-java.util.ArrayList,String,50000,Random lookup,10,100,8.707
-java.util.ArrayList,String,50000,Insert BEGINNING,10,100,4550.334
-java.util.ArrayList,String,50000,Delete BEGINNING,10,100,4531.501
-java.util.ArrayList,String,50000,Insert MIDDLE,10,100,1918.709
-java.util.ArrayList,String,50000,Delete MIDDLE,10,100,1925.584
-java.util.ArrayList,String,50000,Insert END,10,100,6.749
-java.util.ArrayList,String,50000,Delete END,10,100,8.875
-java.util.LinkedList,String,50000,Traversal,10,50000,6.10567
-java.util.LinkedList,String,50000,Random lookup,10,100,22715.874
-java.util.LinkedList,String,50000,Insert BEGINNING,10,100,12.71
-java.util.LinkedList,String,50000,Delete BEGINNING,10,100,10.834
-java.util.LinkedList,String,50000,Insert MIDDLE,10,100,45011.956
-java.util.LinkedList,String,50000,Delete MIDDLE,10,100,43178.543
-java.util.LinkedList,String,50000,Insert END,10,100,25.666
-java.util.LinkedList,String,50000,Delete END,10,100,10.541
-MyArrayList,Integer,100000,Traversal,10,100000,4.783873
-MyArrayList,Integer,100000,Random lookup,10,100,6.334
-MyArrayList,Integer,100000,Insert BEGINNING,10,100,100874.625
-MyArrayList,Integer,100000,Delete BEGINNING,10,100,99323.751
-MyArrayList,Integer,100000,Insert MIDDLE,10,100,52161.166
-MyArrayList,Integer,100000,Delete MIDDLE,10,100,52400.999
-MyArrayList,Integer,100000,Insert END,10,100,4.416
-MyArrayL
+MyArrayList,Integer,10000,Traversal,10,10000,18.49666
+MyArrayList,Integer,10000,Random lookup,10,100,30.668
+MyArrayList,Integer,10000,Insert BEGINNING,10,100,10589.374
+MyArrayList,Integer,10000,Delete BEGINNING,10,100,10722.79
+MyArrayList,Integer,10000,Insert MIDDLE,10,100,5224.79
+MyArrayList,Integer,10000,Delete MIDDLE,10,100,5257.291
+MyArrayList,Integer,10000,Insert END,10,100,18.167
+MyArrayList,Integer,10000,Delete END,10,100,37.748
+SinglyLinkedList,Integer,10000,Traversal,10,10000,42.39416
+SinglyLinkedList,Integer,10000,Random lookup,10,100,10230.207
+SinglyLinkedList,Integer,10000,Insert BEGINNING,10,100,23.417
+SinglyLinkedList,Integer,10000,Delete BEGINNING,10,100,43.832
+SinglyLinkedList,Integer,10000,Insert MIDDLE,10,100,9454.166
+SinglyLinkedList,Integer,10000,Delete MIDDLE,10,100,9148.459
+SinglyLinkedList,Integer,10000,Insert END,10,100,17792.999
+SinglyLinkedList,Integer,10000,Delete END,10,100,17625.415
+java.util.ArrayList,Integer,10000,Traversal,10,10000,39.55127
+java.util.ArrayList,Integer,10000,Random lookup,10,100,26.374
+java.util.ArrayList,Integer,10000,Insert BEGINNING,10,100,872.585
+java.util.ArrayList,Integer,10000,Delete BEGINNING,10,100,821.625
+java.util.ArrayList,Integer,10000,Insert MIDDLE,10,100,385.04
+java.util.ArrayList,Integer,10000,Delete MIDDLE,10,100,419.752
+java.util.ArrayList,Integer,10000,Insert END,10,100,38.334
+java.util.ArrayList,Integer,10000,Delete END,10,100,43.998
+java.util.LinkedList,Integer,10000,Traversal,10,10000,34.49376
+java.util.LinkedList,Integer,10000,Random lookup,10,100,5359.25
+java.util.LinkedList,Integer,10000,Insert BEGINNING,10,100,144.666
+java.util.LinkedList,Integer,10000,Delete BEGINNING,10,100,106.917
+java.util.LinkedList,Integer,10000,Insert MIDDLE,10,100,9661.957
+java.util.LinkedList,Integer,10000,Delete MIDDLE,10,100,8982.668
+java.util.LinkedList,Integer,10000,Insert END,10,100,98.041
+java.util.LinkedList,Integer,10000,Delete END,10,100,47.418
+MyArrayList,String,10000,Traversal,10,10000,40.24956
+MyArrayList,String,10000,Random lookup,10,100,24.125
+MyArrayList,String,10000,Insert BEGINNING,10,100,10192.873
+MyArrayList,String,10000,Delete BEGINNING,10,100,9942.958
+MyArrayList,String,10000,Insert MIDDLE,10,100,5034.542
+MyArrayList,String,10000,Delete MIDDLE,10,100,4988.874
+MyArrayList,String,10000,Insert END,10,100,16.959
+MyArrayList,String,10000,Delete END,10,100,32.791
+SinglyLinkedList,String,10000,Traversal,10,10000,3.52541
+SinglyLinkedList,String,10000,Random lookup,10,100,9088.083
+SinglyLinkedList,String,10000,Insert BEGINNING,10,100,18.46
+SinglyLinkedList,String,10000,Delete BEGINNING,10,100,34.417
+SinglyLinkedList,String,10000,Insert MIDDLE,10,100,9506.874
+SinglyLinkedList,String,10000,Delete MIDDLE,10,100,9539.918
+SinglyLinkedList,String,10000,Insert END,10,100,19730.75
+SinglyLinkedList,String,10000,Delete END,10,100,18280.751
+java.util.ArrayList,String,10000,Traversal,10,10000,3.89207
+java.util.ArrayList,String,10000,Random lookup,10,100,24.583
+java.util.ArrayList,String,10000,Insert BEGINNING,10,100,760.584
+java.util.ArrayList,String,10000,Delete BEGINNING,10,100,762.123
+java.util.ArrayList,String,10000,Insert MIDDLE,10,100,399.168
+java.util.ArrayList,String,10000,Delete MIDDLE,10,100,405.166
+java.util.ArrayList,String,10000,Insert END,10,100,45.79
+java.util.ArrayList,String,10000,Delete END,10,100,42.625
+java.util.LinkedList,String,10000,Traversal,10,10000,5.47208
+java.util.LinkedList,String,10000,Random lookup,10,100,4390.335
+java.util.LinkedList,String,10000,Insert BEGINNING,10,100,28.417
+java.util.LinkedList,String,10000,Delete BEGINNING,10,100,38.958
+java.util.LinkedList,String,10000,Insert MIDDLE,10,100,9102.957
+java.util.LinkedList,String,10000,Delete MIDDLE,10,100,8621.293
+java.util.LinkedList,String,10000,Insert END,10,100,12.124
+java.util.LinkedList,String,10000,Delete END,10,100,8.084
+MyArrayList,Integer,50000,Traversal,10,50000,4.52608
+MyArrayList,Integer,50000,Random lookup,10,100,23.749
+MyArrayList,Integer,50000,Insert BEGINNING,10,100,60126.501
+MyArrayList,Integer,50000,Delete BEGINNING,10,100,51015.791
+MyArrayList,Integer,50000,Insert MIDDLE,10,100,25168.039
+MyArrayList,Integer,50000,Delete MIDDLE,10,100,24549.458
+MyArrayList,Integer,50000,Insert END,10,100,17.458
+MyArrayList,Integer,50000,Delete END,10,100,32.835
+SinglyLinkedList,Integer,50000,Traversal,10,50000,4.564168
+SinglyLinkedList,Integer,50000,Random lookup,10,100,47175.252
+SinglyLinkedList,Integer,50000,Insert BEGINNING,10,100,18.707
+SinglyLinkedList,Integer,50000,Delete BEGINNING,10,100,33.208
+SinglyLinkedList,Integer,50000,Insert MIDDLE,10,100,43170.458
+SinglyLinkedList,Integer,50000,Delete MIDDLE,10,100,43225.458
+SinglyLinkedList,Integer,50000,Insert END,10,100,86945.335
+SinglyLinkedList,Integer,50000,Delete END,10,100,86504.875
+java.util.ArrayList,Integer,50000,Traversal,10,50000,4.682832
+java.util.ArrayList,Integer,50000,Random lookup,10,100,5.792
+java.util.ArrayList,Integer,50000,Insert BEGINNING,10,100,4329.667
+java.util.ArrayList,Integer,50000,Delete BEGINNING,10,100,4394.751
+java.util.ArrayList,Integer,50000,Insert MIDDLE,10,100,1823.791
+java.util.ArrayList,Integer,50000,Delete MIDDLE,10,100,1828.457
+java.util.ArrayList,Integer,50000,Insert END,10,100,6.498
+java.util.ArrayList,Integer,50000,Delete END,10,100,7.541
+java.util.LinkedList,Integer,50000,Traversal,10,50000,5.598418
+java.util.LinkedList,Integer,50000,Random lookup,10,100,20556.042
+java.util.LinkedList,Integer,50000,Insert BEGINNING,10,100,10.249
+java.util.LinkedList,Integer,50000,Delete BEGINNING,10,100,9.543
+java.util.LinkedList,Integer,50000,Insert MIDDLE,10,100,43236.916
+java.util.LinkedList,Integer,50000,Delete MIDDLE,10,100,44272.961
+java.util.LinkedList,Integer,50000,Insert END,10,100,10.709
+java.util.LinkedList,Integer,50000,Delete END,10,100,9.792
+MyArrayList,String,50000,Traversal,10,50000,4.860664
+MyArrayList,String,50000,Random lookup,10,100,25.75
+MyArrayList,String,50000,Insert BEGINNING,10,100,51163.251
+MyArrayList,String,50000,Delete BEGINNING,10,100,54944.21
+MyArrayList,String,50000,Insert MIDDLE,10,100,25575.583
+MyArrayList,String,50000,Delete MIDDLE,10,100,25543.625
+MyArrayList,String,50000,Insert END,10,100,4.625
+MyArrayList,String,50000,Delete END,10,100,7.958
+SinglyLinkedList,String,50000,Traversal,10,50000,4.80233
+SinglyLinkedList,String,50000,Random lookup,10,100,47562.457
+SinglyLinkedList,String,50000,Insert BEGINNING,10,100,19.125
+SinglyLinkedList,String,50000,Delete BEGINNING,10,100,35.46
+SinglyLinkedList,String,50000,Insert MIDDLE,10,100,43460.667
+SinglyLinkedList,String,50000,Delete MIDDLE,10,100,43276.084
+SinglyLinkedList,String,50000,Insert END,10,100,87055.208
+SinglyLinkedList,String,50000,Delete END,10,100,88329.332
+java.util.ArrayList,String,50000,Traversal,10,50000,5.031832
+java.util.ArrayList,String,50000,Random lookup,10,100,9.21
+java.util.ArrayList,String,50000,Insert BEGINNING,10,100,4697.832
+java.util.ArrayList,String,50000,Delete BEGINNING,10,100,4583.166
+java.util.ArrayList,String,50000,Insert MIDDLE,10,100,1925.752
+java.util.ArrayList,String,50000,Delete MIDDLE,10,100,1956.458
+java.util.ArrayList,String,50000,Insert END,10,100,6.875
+java.util.ArrayList,String,50000,Delete END,10,100,8.834
+java.util.LinkedList,String,50000,Traversal,10,50000,6.288668
+java.util.LinkedList,String,50000,Random lookup,10,100,21693.958
+java.util.LinkedList,String,50000,Insert BEGINNING,10,100,11.043
+java.util.LinkedList,String,50000,Delete BEGINNING,10,100,10.084
+java.util.LinkedList,String,50000,Insert MIDDLE,10,100,43254.834
+java.util.LinkedList,String,50000,Delete MIDDLE,10,100,43149.374
+java.util.LinkedList,String,50000,Insert END,10,100,20.541
+java.util.LinkedList,String,50000,Delete END,10,100,10.417
+MyArrayList,Integer,100000,Traversal,10,100000,4.825085
+MyArrayList,Integer,100000,Random lookup,10,100,6.125
+MyArrayList,Integer,100000,Insert BEGINNING,10,100,101998.706
+MyArrayList,Integer,100000,Delete BEGINNING,10,100,99994.374
+MyArrayList,Integer,100000,Insert MIDDLE,10,100,50727.957
+MyArrayList,Integer,100000,Delete MIDDLE,10,100,51754.081
+MyArrayList,Integer,100000,Insert END,10,100,4.541
+MyArrayList,Integer,100000,Delete END,10,100,6.541
+SinglyLinkedList,Integer,100000,Traversal,10,100000,4.481458
+SinglyLinkedList,Integer,100000,Random lookup,10,100,85075.292
+SinglyLinkedList,Integer,100000,Insert BEGINNING,10,100,7.668
+SinglyLinkedList,Integer,100000,Delete BEGINNING,10,100,7.083
+SinglyLinkedList,Integer,100000,Insert MIDDLE,10,100,86719.585
+SinglyLinkedList,Integer,100000,Delete MIDDLE,10,100,87316.457
+SinglyLinkedList,Integer,100000,Insert END,10,100,177070.918
+SinglyLinkedList,Integer,100000,Delete END,10,100,176270.667
+java.util.ArrayList,Integer,100000,Traversal,10,100000,4.706876
+java.util.ArrayList,Integer,100000,Random lookup,10,100,6.958
+java.util.ArrayList,Integer,100000,Insert BEGINNING,10,100,8871.208
+java.util.ArrayList,Integer,100000,Delete BEGINNING,10,100,9119.377
+java.util.ArrayList,Integer,100000,Insert MIDDLE,10,100,4517.417
+java.util.ArrayList,Integer,100000,Delete MIDDLE,10,100,4533.418
+java.util.ArrayList,Integer,100000,Insert END,10,100,4.294
+java.util.ArrayList,Integer,100000,Delete END,10,100,4.623
+java.util.LinkedList,Integer,100000,Traversal,10,100000,5.932582
+java.util.LinkedList,Integer,100000,Random lookup,10,100,44019.25
+java.util.LinkedList,Integer,100000,Insert BEGINNING,10,100,29.294
+java.util.LinkedList,Integer,100000,Delete BEGINNING,10,100,48.457
+java.util.LinkedList,Integer,100000,Insert MIDDLE,10,100,87533.623
+java.util.LinkedList,Integer,100000,Delete MIDDLE,10,100,86753.125
+java.util.LinkedList,Integer,100000,Insert END,10,100,26.544
+java.util.LinkedList,Integer,100000,Delete END,10,100,41.167
+MyArrayList,String,100000,Traversal,10,100000,4.874502
+MyArrayList,String,100000,Random lookup,10,100,6.875
+MyArrayList,String,100000,Insert BEGINNING,10,100,102612.5
+MyArrayList,String,100000,Delete BEGINNING,10,100,101463.208
+MyArrayList,String,100000,Insert MIDDLE,10,100,52503.502
+MyArrayList,String,100000,Delete MIDDLE,10,100,51944.168
+MyArrayList,String,100000,Insert END,10,100,4.457
+MyArrayList,String,100000,Delete END,10,100,16.04
+SinglyLinkedList,String,100000,Traversal,10,100000,4.808833
+SinglyLinkedList,String,100000,Random lookup,10,100,87535.793
+SinglyLinkedList,String,100000,Insert BEGINNING,10,100,11.042
+SinglyLinkedList,String,100000,Delete BEGINNING,10,100,7.207
+SinglyLinkedList,String,100000,Insert MIDDLE,10,100,87250.209
+SinglyLinkedList,String,100000,Delete MIDDLE,10,100,88969.167
+SinglyLinkedList,String,100000,Insert END,10,100,176067.252
+SinglyLinkedList,String,100000,Delete END,10,100,172873.542
+java.util.ArrayList,String,100000,Traversal,10,100000,4.849626
+java.util.ArrayList,String,100000,Random lookup,10,100,38.834
+java.util.ArrayList,String,100000,Insert BEGINNING,10,100,9121.207
+java.util.ArrayList,String,100000,Delete BEGINNING,10,100,8995.584
+java.util.ArrayList,String,100000,Insert MIDDLE,10,100,4546.667
+java.util.ArrayList,String,100000,Delete MIDDLE,10,100,4521.043
+java.util.ArrayList,String,100000,Insert END,10,100,3.708
+java.util.ArrayList,String,100000,Delete END,10,100,4.917
+java.util.LinkedList,String,100000,Traversal,10,100000,6.210207
+java.util.LinkedList,String,100000,Random lookup,10,100,43925.207
+java.util.LinkedList,String,100000,Insert BEGINNING,10,100,37.375
+java.util.LinkedList,String,100000,Delete BEGINNING,10,100,41.25
+java.util.LinkedList,String,100000,Insert MIDDLE,10,100,86712.5
+java.util.LinkedList,String,100000,Delete MIDDLE,10,100,88519.124
+java.util.LinkedList,String,100000,Insert END,10,100,12.126
+java.util.LinkedList,String,100000,Delete END,10,100,16.376
+MyArrayList,Integer,300000,Traversal,10,300000,4.644542
+MyArrayList,Integer,300000,Random lookup,10,100,1.541
+MyArrayList,Integer,300000,Insert BEGINNING,10,100,1305138.583
+MyArrayList,Integer,300000,Delete BEGINNING,10,100,1330526.0
+MyArrayList,Integer,300000,Insert MIDDLE,10,100,659828.498
+MyArrayList,Integer,300000,Delete MIDDLE,10,100,661245.71
+MyArrayList,Integer,300000,Insert END,10,100,2.834
+MyArrayList,Integer,300000,Delete END,10,100,2.04
+SinglyLinkedList,Integer,300000,Traversal,10,300000,4.542208333333333
+SinglyLinkedList,Integer,300000,Random lookup,10,100,234229.752
+SinglyLinkedList,Integer,300000,Insert BEGINNING,10,100,12.333
+SinglyLinkedList,Integer,300000,Delete BEGINNING,10,100,3.25
+SinglyLinkedList,Integer,300000,Insert MIDDLE,10,100,256403.624
+SinglyLinkedList,Integer,300000,Delete MIDDLE,10,100,256271.791
+SinglyLinkedList,Integer,300000,Insert END,10,100,524478.25
+SinglyLinkedList,Integer,300000,Delete END,10,100,532569.958
+java.util.ArrayList,Integer,300000,Traversal,10,300000,4.874389
+java.util.ArrayList,Integer,300000,Random lookup,10,100,5.959
+java.util.ArrayList,Integer,300000,Insert BEGINNING,10,100,27684.249
+java.util.ArrayList,Integer,300000,Delete BEGINNING,10,100,27152.543
+java.util.ArrayList,Integer,300000,Insert MIDDLE,10,100,13673.21
+java.util.ArrayList,Integer,300000,Delete MIDDLE,10,100,13722.583
+java.util.ArrayList,Integer,300000,Insert END,10,100,5.25
+java.util.ArrayList,Integer,300000,Delete END,10,100,49.791
+java.util.LinkedList,Integer,300000,Traversal,10,300000,5.901485666666667
+java.util.LinkedList,Integer,300000,Random lookup,10,100,130729.793
+java.util.LinkedList,Integer,300000,Insert BEGINNING,10,100,10.462
+java.util.LinkedList,Integer,300000,Delete BEGINNING,10,100,10.293
+java.util.LinkedList,Integer,300000,Insert MIDDLE,10,100,258111.583
+java.util.LinkedList,Integer,300000,Delete MIDDLE,10,100,257627.25
+java.util.LinkedList,Integer,300000,Insert END,10,100,15.377
+java.util.LinkedList,Integer,300000,Delete END,10,100,5.292
+MyArrayList,String,300000,Traversal,10,300000,5.004
+MyArrayList,String,300000,Random lookup,10,100,1.499
+MyArrayList,String,300000,Insert BEGINNING,10,100,1308357.207
+MyArrayList,String,300000,Delete BEGINNING,10,100,1312460.959
+MyArrayList,String,300000,Insert MIDDLE,10,100,658090.083
+MyArrayList,String,300000,Delete MIDDLE,10,100,659575.541
+MyArrayList,String,300000,Insert END,10,100,2.667
+MyArrayList,String,300000,Delete END,10,100,1.998
+SinglyLinkedList,String,300000,Traversal,10,300000,4.866027666666667
+SinglyLinkedList,String,300000,Random lookup,10,100,241584.208
+SinglyLinkedList,String,300000,Insert BEGINNING,10,100,3.374
+SinglyLinkedList,String,300000,Delete BEGINNING,10,100,2.542
+SinglyLinkedList,String,300000,Insert MIDDLE,10,100,257616.75
+SinglyLinkedList,String,300000,Delete MIDDLE,10,100,249689.999
+SinglyLinkedList,String,300000,Insert END,10,100,524951.833
+SinglyLinkedList,String,300000,Delete END,10,100,518894.625
+java.util.ArrayList,String,300000,Traversal,10,300000,4.984639333333333
+java.util.ArrayList,String,300000,Random lookup,10,100,1.667
+java.util.ArrayList,String,300000,Insert BEGINNING,10,100,27287.75
+java.util.ArrayList,String,300000,Delete BEGINNING,10,100,26987.251
+java.util.ArrayList,String,300000,Insert MIDDLE,10,100,13644.794
+java.util.ArrayList,String,300000,Delete MIDDLE,10,100,13598.542
+java.util.ArrayList,String,300000,Insert END,10,100,4.17
+java.util.ArrayList,String,300000,Delete END,10,100,4.333
+java.util.LinkedList,String,300000,Traversal,10,300000,6.0164306666666665
+java.util.LinkedList,String,300000,Random lookup,10,100,126854.127
+java.util.LinkedList,String,300000,Insert BEGINNING,10,100,6.458
+java.util.LinkedList,String,300000,Delete BEGINNING,10,100,4.832
+java.util.LinkedList,String,300000,Insert MIDDLE,10,100,251221.333
+java.util.LinkedList,String,300000,Delete MIDDLE,10,100,254374.626
+java.util.LinkedList,String,300000,Insert END,10,100,7.708
+java.util.LinkedList,String,300000,Delete END,10,100,5.167
+MyArrayList,Integer,500000,Traversal,10,500000,4.6228
+MyArrayList,Integer,500000,Random lookup,10,100,2.122
+MyArrayList,Integer,500000,Insert BEGINNING,10,100,2199567.667
+MyArrayList,Integer,500000,Delete BEGINNING,10,100,2179043.625
+MyArrayList,Integer,500000,Insert MIDDLE,10,100,1088015.793
+MyArrayList,Integer,500000,Delete MIDDLE,10,100,1087220.54
+MyArrayList,Integer,500000,Insert END,10,100,2.458
+MyArrayList,Integer,500000,Delete END,10,100,2.209
+SinglyLinkedList,Integer,500000,Traversal,10,500000,4.5468998
+SinglyLinkedList,Integer,500000,Random lookup,10,100,423885.833
+SinglyLinkedList,Integer,500000,Insert BEGINNING,10,100,11.168
+SinglyLinkedList,Integer,500000,Delete BEGINNING,10,100,3.334
+SinglyLinkedList,Integer,500000,Insert MIDDLE,10,100,435929.082
+SinglyLinkedList,Integer,500000,Delete MIDDLE,10,100,437652.084
+SinglyLinkedList,Integer,500000,Insert END,10,100,878218.377
+SinglyLinkedList,Integer,500000,Delete END,10,100,878699.459
+java.util.ArrayList,Integer,500000,Traversal,10,500000,4.8395586
+java.util.ArrayList,Integer,500000,Random lookup,10,100,1.875
+java.util.ArrayList,Integer,500000,Insert BEGINNING,10,100,45224.126
+java.util.ArrayList,Integer,500000,Delete BEGINNING,10,100,44469.878
+java.util.ArrayList,Integer,500000,Insert MIDDLE,10,100,22611.625
+java.util.ArrayList,Integer,500000,Delete MIDDLE,10,100,22830.667
+java.util.ArrayList,Integer,500000,Insert END,10,100,4.207
+java.util.ArrayList,Integer,500000,Delete END,10,100,4.332
+java.util.LinkedList,Integer,500000,Traversal,10,500000,5.8344416
+java.util.LinkedList,Integer,500000,Random lookup,10,100,244852.791
+java.util.LinkedList,Integer,500000,Insert BEGINNING,10,100,6.585
+java.util.LinkedList,Integer,500000,Delete BEGINNING,10,100,4.832
+java.util.LinkedList,Integer,500000,Insert MIDDLE,10,100,470419.167
+java.util.LinkedList,Integer,500000,Delete MIDDLE,10,100,448943.04
+java.util.LinkedList,Integer,500000,Insert END,10,100,4.748
+java.util.LinkedList,Integer,500000,Delete END,10,100,4.707
+MyArrayList,String,500000,Traversal,10,500000,4.7043832
+MyArrayList,String,500000,Random lookup,10,100,1.5
+MyArrayList,String,500000,Insert BEGINNING,10,100,2176022.209
+MyArrayList,String,500000,Delete BEGINNING,10,100,2178423.793
+MyArrayList,String,500000,Insert MIDDLE,10,100,1087575.084
+MyArrayList,String,500000,Delete MIDDLE,10,100,1088201.749
+MyArrayList,String,500000,Insert END,10,100,2.749
+MyArrayList,String,500000,Delete END,10,100,1.915
+SinglyLinkedList,String,500000,Traversal,10,500000,4.7006748
+SinglyLinkedList,String,500000,Random lookup,10,100,421694.082
+SinglyLinkedList,String,500000,Insert BEGINNING,10,100,3.083
+SinglyLinkedList,String,500000,Delete BEGINNING,10,100,2.666
+SinglyLinkedList,String,500000,Insert MIDDLE,10,100,435268.625
+SinglyLinkedList,String,500000,Delete MIDDLE,10,100,423434.041
+SinglyLinkedList,String,500000,Insert END,10,100,878376.538
+SinglyLinkedList,String,500000,Delete END,10,100,860369.876
+java.util.ArrayList,String,500000,Traversal,10,500000,5.2543336
+java.util.ArrayList,String,500000,Random lookup,10,100,1.875
+java.util.ArrayList,String,500000,Insert BEGINNING,10,100,45139.709
+java.util.ArrayList,String,500000,Delete BEGINNING,10,100,45167.876
+java.util.ArrayList,String,500000,Insert MIDDLE,10,100,22667.917
+java.util.ArrayList,String,500000,Delete MIDDLE,10,100,22668.0
+java.util.ArrayList,String,500000,Insert END,10,100,4.121
+java.util.ArrayList,String,500000,Delete END,10,100,4.417
+java.util.LinkedList,String,500000,Traversal,10,500000,5.9720584
+java.util.LinkedList,String,500000,Random lookup,10,100,236212.501
+java.util.LinkedList,String,500000,Insert BEGINNING,10,100,5.043
+java.util.LinkedList,String,500000,Delete BEGINNING,10,100,4.874
+java.util.LinkedList,String,500000,Insert MIDDLE,10,100,426540.124
+java.util.LinkedList,String,500000,Delete MIDDLE,10,100,434456.126
+java.util.LinkedList,String,500000,Insert END,10,100,4.499
+java.util.LinkedList,String,500000,Delete END,10,100,4.665

@@ -1,10 +1,10 @@
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
-//type parameter
+//Type parameter
 public class MyArrayList<E> implements Iterable<E> {
 
-	// type parameter as type
+	// Type parameter as type (String, Integer, Double ...)
 	private E[] elements;
 	private int size;
 
@@ -16,12 +16,12 @@ public class MyArrayList<E> implements Iterable<E> {
 		size = 0;
 	}
 
-	// return the number of elements in the list
+	// Return the number of elements in the list
 	public int size() {
 		return size;
 	}
 
-	// return element at position index
+	// Return element at position index
 	public E get(int index) {
 		if (index < 0 || index >= size)
 			throw new ArrayIndexOutOfBoundsException(index);
@@ -30,7 +30,7 @@ public class MyArrayList<E> implements Iterable<E> {
 			return elements[index];
 	}
 
-	// replece element at position index with newElement
+	// Replece element at position index with newElement
 	public E set(int index, E newValue) {
 		if (index < 0 || index >= size)
 			throw new ArrayIndexOutOfBoundsException(index);
@@ -39,7 +39,7 @@ public class MyArrayList<E> implements Iterable<E> {
 		return oldvalue;
 	}
 
-	// add object to the end of the list, return true
+	// Add object to the end of the list, return true
 	public boolean add(E obj) {
 		growIfFull();
 		elements[size] = obj;
@@ -59,7 +59,7 @@ public class MyArrayList<E> implements Iterable<E> {
 		}
 	}
 
-	// Insert obj at position index
+	// Add mehtod, insert obj at position index
 	public void add(int index, E obj) {
 		if (index < 0 || index > size)
 			throw new ArrayIndexOutOfBoundsException(index);
@@ -70,23 +70,23 @@ public class MyArrayList<E> implements Iterable<E> {
 		elements[index] = obj;
 		size++;
 	}
-	
-	//add remove method
+
+	// Remove method
 	public E remove(int index) {
-	    if (index < 0 || index >= size) {
-	        throw new IndexOutOfBoundsException("Index: " + index);
-	    }
+		if (index < 0 || index >= size) {
+			throw new IndexOutOfBoundsException("Index: " + index);
+		}
 
-	    E removed = elements[index];
+		E removed = elements[index];
 
-	    for (int i = index; i < size - 1; i++) {
-	        elements[i] = elements[i + 1];
-	    }
+		for (int i = index; i < size - 1; i++) {
+			elements[i] = elements[i + 1];
+		}
 
-	    size--;
-	    elements[size] = null;
+		size--;
+		elements[size] = null;
 
-	    return removed;
+		return removed;
 	}
 
 	// Iterator method

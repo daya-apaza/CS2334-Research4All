@@ -3,9 +3,9 @@ import java.util.NoSuchElementException;
 import java.util.Objects;
 
 public class SinglyLinkedList<E> implements Iterable<E> {
-
-    private Node first;
-    private int size;
+	
+    private Node first; //First node is the list, null if empty
+    private int size; //Number of nodes in the list
 
     // Each node stores one element and a reference to the next node.
     private class Node {
@@ -23,25 +23,30 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         }
     }
 
+    // Create empty list
     public SinglyLinkedList() {
         first = null;
         size = 0;
     }
-
+    
+    // return number of elements of list
     public int size() {
         return size;
     }
-
+    
+    // Return true if the list is empty
     public boolean isEmpty() {
         return size == 0;
     }
-
+    
+    // Insert an element at the beginning of the list.
     private void addFirst(E obj) {
         // The new node points to the old first node.
         first = new Node(obj, first);
         size++;
     }
-
+    
+    // Remove and return the first element.
     private E removeFirst() {
         if (first == null) {
             throw new NoSuchElementException();
@@ -53,7 +58,7 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         return obj;
     }
 
-    // Add at the end, as on slide 37.
+    // Insert an element at the end of the list
     public void add(E obj) {
         if (first == null) {
             addFirst(obj);
@@ -69,7 +74,7 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         size++;
     }
 
-    // Walk from the first node to the node at index.
+    // Return the node at the given index.
     private Node nodeAt(int index) {
         if (index < 0 || index >= size) {
             throw new IndexOutOfBoundsException();
@@ -81,7 +86,8 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         }
         return current;
     }
-
+    
+    //Add method
     public void add(int index, E obj) {
         if (index < 0 || index > size) {
             throw new IndexOutOfBoundsException();
@@ -98,7 +104,8 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         nodeBefore.next = newNode;
         size++;
     }
-
+    
+    // Remove method
     public E remove(int index) {
         if (index < 0 || index >= size) {
             throw new IndexOutOfBoundsException();
@@ -114,7 +121,8 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         size--;
         return nodeToRemove.data;
     }
-
+    
+    // Get method
     public E get(int index) {
         return nodeAt(index).data;
     }
@@ -125,7 +133,8 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         current.data = obj;
         return oldData;
     }
-
+    
+    // Contains method
     public boolean contains(Object obj) {
         Node current = first;
         while (current != null) {
@@ -138,6 +147,7 @@ public class SinglyLinkedList<E> implements Iterable<E> {
     }
 
     @Override
+    //Show elements in order
     public String toString() {
         StringBuilder result = new StringBuilder();
         Node current = first;
@@ -150,6 +160,7 @@ public class SinglyLinkedList<E> implements Iterable<E> {
         return result.append("null").toString();
     }
     
+    //Iterator method
     @Override
     public Iterator<E> iterator() {
         return new Iterator<E>() {
